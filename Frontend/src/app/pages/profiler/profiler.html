@@ -1,0 +1,627 @@
+<section class="page" id="page-profiler">
+    <div class="profiler-header">
+    <h3>Student Profiler</h3>
+    <p>Generate candidate shortlists based on job requirements and student profiles</p>
+    </div>
+    <div class="job-board">
+        <div class="job-head">
+            <div class="job-slide">
+                <h3>Job Openings</h3>
+                <div class="custom-dropdown" (click)="toggleCustomDropdown()">
+                    <div class="custom-selected">{{ customSelected }}</div>
+                    <i class="fa-solid" [ngClass]="isCustomOpen ? 'fa-angle-up' : 'fa-angle-down'"></i>
+
+                    <ul class="custom-options" *ngIf="isCustomOpen">
+                        <li *ngFor="let option of customOptions"
+                            (click)="selectCustomOption(option); $event.stopPropagation()">
+                            {{ option }}
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <p>Easily manage and track all live interview listings across domains. View key job details,
+                required skills, and take quick actions to begin shortlisting top candidates.</p>
+        </div>
+        <div class="table-container">
+            <table class="custom-table" style="width: 100%;">
+                <tr>
+                    <th>Compnay Name</th>
+                    <th>Job Title</th>
+                    <th>Date</th>
+                    <th>Interview Type</th>
+                    <th>Job description</th>
+                    <th>Domain</th>
+                    <th>Skills</th>
+                    <th>Actions</th>
+                </tr>
+                <tr>
+                    <td>Google</td>
+                    <td>Front End Engineer</td>
+                    <td>21/06/2025</td>
+                    <td>Technical</td>
+                    <td><img src="https://dlvkyia8i4zmz.cloudfront.net/GC3donpkTMSx6un4xM6g_Frame__21_.png" class="tech-img"></td>
+                    <td>Development</td>
+                    <td>
+                        <div class="table_grid">
+                            <p class="table-skill">JavaScript</p>
+                            <p class="table-skill">MongoDB</p>
+                            <p class="table-skill">Docker</p>
+                            <p class="table-skill">Kubernetes</p>
+                        </div>
+                    </td>
+                    <td>
+                        <p class="tab_para">Start shortlisting</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Google</td>
+                    <td>Front End Engineer</td>
+                    <td>21/06/2025</td>
+                    <td>Technical</td>
+                    <td><img src="https://dlvkyia8i4zmz.cloudfront.net/GC3donpkTMSx6un4xM6g_Frame__21_.png" class="tech-img"></td>
+                    <td>Development</td>
+                    <td>
+                        <div class="table_grid">
+                            <p class="table-skill">JavaScript</p>
+                            <p class="table-skill">MongoDB</p>
+                            <p class="table-skill">Docker</p>
+                            <p class="table-skill">Kubernetes</p>
+                        </div>
+                    </td>
+                    <td>
+                        <p class="tab_para">Start shortlisting</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Google</td>
+                    <td>Front End Engineer</td>
+                    <td>21/06/2025</td>
+                    <td>Technical</td>
+                    <td><img src="https://dlvkyia8i4zmz.cloudfront.net/GC3donpkTMSx6un4xM6g_Frame__21_.png" class="tech-img"></td>
+                    <td>Development</td>
+                    <td>
+                        <div class="table_grid">
+                            <p class="table-skill">JavaScript</p>
+                            <p class="table-skill">MongoDB</p>
+                            <p class="table-skill">Docker</p>
+                            <p class="table-skill">Kubernetes</p>
+                        </div>
+                    </td>
+                    <td>
+                        <p class="tab_para">Start shortlisting</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Google</td>
+                    <td>Front End Engineer</td>
+                    <td>21/06/2025</td>
+                    <td>Technical</td>
+                    <td><img src="https://dlvkyia8i4zmz.cloudfront.net/GC3donpkTMSx6un4xM6g_Frame__21_.png" class="tech-img"></td>
+                    <td>Development</td>
+                    <td>
+                        <div class="table_grid">
+                            <p class="table-skill">JavaScript</p>
+                            <p class="table-skill">MongoDB</p>
+                            <p class="table-skill">Docker</p>
+                            <p class="table-skill">Kubernetes</p>
+                        </div>
+                    </td>
+                    <td>
+                        <p class="tab_para">Start shortlisting</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Google</td>
+                    <td>Front End Engineer</td>
+                    <td>21/06/2025</td>
+                    <td>Technical</td>
+                    <td><img src="https://dlvkyia8i4zmz.cloudfront.net/GC3donpkTMSx6un4xM6g_Frame__21_.png" class="tech-img"></td>
+                    <td>Development</td>
+                    <td>
+                        <div class="table_grid">
+                            <p class="table-skill">JavaScript</p>
+                            <p class="table-skill">MongoDB</p>
+                            <p class="table-skill">Docker</p>
+                            <p class="table-skill">Kubernetes</p>
+                        </div>
+                    </td>
+                    <td>
+                        <p class="tab_para">Start shortlisting</p>
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </div>
+    <div class="information">
+        <h3>Job Info</h3>
+        <div class="job_info">
+            <div class="show-info">
+                <div class="show-left">
+                    <p class="show-text">Compnay Name <span class="show-tile">Google</span></p>
+                    <p class="show-text">Job Title <span class="show-tile">Front End Engineer</span></p>
+                    <p class="show-text">Interview Type<span class="show-tile">Technical</span></p>
+                </div>
+                <div class="show_right">
+                    <p class="show-text">Domain<span class="show-tile">Development</span></p>
+                    <p class="show-text-new">Interview Type<span class="show-tile-new"><a href="#">JavaScript</a><a
+                                href="#">JavaScript</a>
+                            <a href="#">JavaScript</a><a href="#">JavaScript</a></span></p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="parameters">
+        <div class="para-head">
+            <h3>Parameter Weightage Configuration</h3>
+            <p>Adjust the weightage for each evaluation parameter. Total should equal 100%.</p>
+        </div>
+        <div class="score-container">
+            <div class="score-block" data-label="Work Experience" data-value="70">
+                <div class="score">
+                    <span>Work Experience</span>
+                    <span>70%</span>
+                </div>
+                <div class="bar-wrapper">
+                    <div class="bar" style="width: 70%;">
+                        <div class="knob"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="score-block" data-label="Work Experience" data-value="70">
+                <div class="score">
+                    <span>Work Experience</span>
+                    <span>70%</span>
+                </div>
+                <div class="bar-wrapper">
+                    <div class="bar" style="width: 70%;">
+                        <div class="knob"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="score-block" data-label="Work Experience" data-value="70">
+                <div class="score">
+                    <span>Work Experience</span>
+                    <span>70%</span>
+                </div>
+                <div class="bar-wrapper">
+                    <div class="bar" style="width: 70%;">
+                        <div class="knob"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="score-block" data-label="Work Experience" data-value="70">
+                <div class="score">
+                    <span>Work Experience</span>
+                    <span>70%</span>
+                </div>
+                <div class="bar-wrapper">
+                    <div class="bar" style="width: 70%;">
+                        <div class="knob"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="score-block" data-label="Work Experience" data-value="70">
+                <div class="score">
+                    <span>Work Experience</span>
+                    <span>70%</span>
+                </div>
+                <div class="bar-wrapper">
+                    <div class="bar" style="width: 70%;">
+                        <div class="knob"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="score-block" data-label="Work Experience" data-value="70">
+                <div class="score">
+                    <span>Work Experience</span>
+                    <span>70%</span>
+                </div>
+                <div class="bar-wrapper">
+                    <div class="bar" style="width: 70%;">
+                        <div class="knob"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="para-btn">
+            <button class="return">Reset</button>
+            <button class="report">Show the Result</button>
+        </div>
+    </div>
+    <div class="total">
+        <div class="total-card">
+            <h3 class="total-star">Total Candidates<span class="total-span"><i class="fa-solid fa-users"></i></span>
+            </h3>
+            <p>70</p>
+        </div>
+        <div class="total-card">
+            <h3 class="total-star">Shortlisted<span class="tool-span"><img
+                        src="https://dlvkyia8i4zmz.cloudfront.net/MapgPnrcRsWKaHKkaXRR_Vector__12_.png">
+                </span> </h3>
+            <p>12</p>
+        </div>
+    </div>
+    <div class="hired">
+
+  <div class="hir-head">
+    <div class="hired-head">
+      <h3>Shortlisted Candidates</h3>
+
+      <div class="roomy">
+        <div class="r-contain">
+          <!-- Grid view button -->
+          <img 
+            src="https://dlvkyia8i4zmz.cloudfront.net/D0demYDRC5nuF1lfQyWQ_Frame__22_.png"
+            class="rom-img" 
+            alt="Grid view"
+            (click)="showPanelA()"
+            [class.active]="activePanel === 'a'">
+
+          <!-- List view button -->
+          <img 
+            src="https://dlvkyia8i4zmz.cloudfront.net/j37qRDVvTTGOxrApPLDH_Frame__23_.png"
+            class="rom-1-img" 
+            alt="List view"
+            (click)="showPanelB()"
+            [class.active]="activePanel === 'b'">
+        </div>
+      </div>
+    </div>
+    <p>Found&nbsp;4&nbsp;students matching the job requirements</p>
+  </div>
+
+        <div class="panels">
+            <section class="panel-a" *ngIf="activePanel === 'a'">
+
+                <div class="shortlisted_grid">
+                    <div class="hired_data">
+                        <div class="hired-data-head">
+                            <div class="hired_data_left">
+                                <div class="avatar" style="background: var(--color-grey-93, #DBEAFE);">
+                                    SC
+                                </div>
+                                <div class="avatar_title">
+                                    <h4>Sarah Chen</h4>
+                                    <p>Sarah Chen@mastersunion.org</p>
+                                    <p>Computer Science • Masters Union</p>
+                                </div>
+                            </div>
+
+                            <div class="hired_data_right">
+                                <h3>92%</h3>
+                                <p>Match Score</p>
+                            </div>
+                        </div>
+                        <div class="hired_data_centre">
+                            <div class="scores">
+                                <p class="score-p">3.8 <span class="score_Span">GPA</span></p>
+                                <p class="score-p">2.5y<span class="score_Span">Experience</span></p>
+                                <p class="score-p">8.7<span class="score_Span">AI Interview</span></p>
+                                <p class="score-p">9.1<span class="score_Span">Mock Score</span></p>
+                            </div>
+                            <div class="match">
+                                <div class="skills-show">
+                                    <h5>Skills Match</h5>
+                                    <div class="skill_over">
+                                        <p>react</p>
+                                        <p>node.js</p>
+                                        <p>Python</p>
+                                        <p>Aws</p>
+                                    </div>
+                                </div>
+                                <div class="progress">
+                                    <p class="progress-label">Technical skills <span class="label_span">90%</span>
+                                    </p>
+                                    <div class="progress__container">
+                                        <div class="progress__bar">
+                                            <div class="progress__fill" style="width: 90%;"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="progress">
+                                    <p class="progress-label">Behavioral Skills<span class="label_span">90%</span>
+                                    </p>
+                                    <div class="progress__container">
+                                        <div class="progress__bar">
+                                            <div class="progress__fill" style="width: 80%;"></div>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hired_data">
+                        <div class="hired-data-head">
+                            <div class="hired_data_left">
+                                <div class="avatar" style="background: var(--color-grey-93, #DBEAFE);">
+                                    RP
+                                </div>
+                                <div class="avatar_title">
+                                    <h4>Raj Patel</h4>
+                                    <p>Raj Patel@mastersunion.org</p>
+                                    <p>Engineering • Masters Union</p>
+                                </div>
+                            </div>
+
+                            <div class="hired_data_right">
+                                <h3>85%</h3>
+                                <p>Match Score</p>
+                            </div>
+                        </div>
+                        <div class="hired_data_centre">
+                            <div class="scores">
+                                <p class="score-p">3.8 <span class="score_Span">GPA</span></p>
+                                <p class="score-p">2.5y<span class="score_Span">Experience</span></p>
+                                <p class="score-p">8.7<span class="score_Span">AI Interview</span></p>
+                                <p class="score-p">9.1<span class="score_Span">Mock Score</span></p>
+                            </div>
+                            <div class="match">
+                                <div class="skills-show">
+                                    <h5>Skills Match</h5>
+                                    <div class="skill_over">
+                                        <p>react</p>
+                                        <p>node.js</p>
+                                        <p>Python</p>
+                                        <p>Aws</p>
+                                    </div>
+                                </div>
+                                <div class="progress">
+                                    <p class="progress-label">Technical skills <span class="label_span">88%</span>
+                                    </p>
+                                    <div class="progress__container">
+                                        <div class="progress__bar">
+                                            <div class="progress__fill" style="width: 88%;"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="progress">
+                                    <p class="progress-label">Behavioral Skills<span class="label_span">75%</span>
+                                    </p>
+                                    <div class="progress__container">
+                                        <div class="progress__bar">
+                                            <div class="progress__fill" style="width: 75%;"></div>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hired_data">
+                        <div class="hired-data-head">
+                            <div class="hired_data_left">
+                                <div class="avatar" style="background: var(--color-grey-93, #DBEAFE);">
+                                    SC
+                                </div>
+                                <div class="avatar_title">
+                                    <h4>Sarah Chen</h4>
+                                    <p>Sarah Chen@mastersunion.org</p>
+                                    <p>Computer Science • Masters Union</p>
+                                </div>
+                            </div>
+
+                            <div class="hired_data_right">
+                                <h3>92%</h3>
+                                <p>Match Score</p>
+                            </div>
+                        </div>
+                        <div class="hired_data_centre">
+                            <div class="scores">
+                                <p class="score-p">3.8 <span class="score_Span">GPA</span></p>
+                                <p class="score-p">2.5y<span class="score_Span">Experience</span></p>
+                                <p class="score-p">8.7<span class="score_Span">AI Interview</span></p>
+                                <p class="score-p">9.1<span class="score_Span">Mock Score</span></p>
+                            </div>
+                            <div class="match">
+                                <div class="skills-show">
+                                    <h5>Skills Match</h5>
+                                    <div class="skill_over">
+                                        <p>react</p>
+                                        <p>node.js</p>
+                                        <p>Python</p>
+                                        <p>Aws</p>
+                                    </div>
+                                </div>
+                                <div class="progress">
+                                    <p class="progress-label">Technical skills <span class="label_span">90%</span>
+                                    </p>
+                                    <div class="progress__container">
+                                        <div class="progress__bar">
+                                            <div class="progress__fill" style="width: 90%;"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="progress">
+                                    <p class="progress-label">Behavioral Skills<span class="label_span">90%</span>
+                                    </p>
+                                    <div class="progress__container">
+                                        <div class="progress__bar">
+                                            <div class="progress__fill" style="width: 80%;"></div>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hired_data">
+                        <div class="hired-data-head">
+                            <div class="hired_data_left">
+                                <div class="avatar" style="background: var(--color-grey-93, #DBEAFE);">
+                                    RP
+                                </div>
+                                <div class="avatar_title">
+                                    <h4>Raj Patel</h4>
+                                    <p>Raj Patel@mastersunion.org</p>
+                                    <p>Engineering • Masters Union</p>
+                                </div>
+                            </div>
+
+                            <div class="hired_data_right">
+                                <h3>85%</h3>
+                                <p>Match Score</p>
+                            </div>
+                        </div>
+                        <div class="hired_data_centre">
+                            <div class="scores">
+                                <p class="score-p">3.8 <span class="score_Span">GPA</span></p>
+                                <p class="score-p">2.5y<span class="score_Span">Experience</span></p>
+                                <p class="score-p">8.7<span class="score_Span">AI Interview</span></p>
+                                <p class="score-p">9.1<span class="score_Span">Mock Score</span></p>
+                            </div>
+                            <div class="match">
+                                <div class="skills-show">
+                                    <h5>Skills Match</h5>
+                                    <div class="skill_over">
+                                        <p>react</p>
+                                        <p>node.js</p>
+                                        <p>Python</p>
+                                        <p>Aws</p>
+                                    </div>
+                                </div>
+                                <div class="progress">
+                                    <p class="progress-label">Technical skills <span class="label_span">88%</span>
+                                    </p>
+                                    <div class="progress__container">
+                                        <div class="progress__bar">
+                                            <div class="progress__fill" style="width: 88%;"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="progress">
+                                    <p class="progress-label">Behavioral Skills<span class="label_span">75%</span>
+                                    </p>
+                                    <div class="progress__container">
+                                        <div class="progress__bar">
+                                            <div class="progress__fill" style="width: 75%;"></div>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="panel-b"  *ngIf="activePanel === 'b'">
+                <div class="panel-b_container">
+                    <div class="table-container">
+                        <table class="selected_table" style="width: 100%;">
+                            <tr>
+                                <th>Cohorts</th>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Domain</th>
+                                <th>GPA</th>
+                                <th>Experience</th>
+                                <th>ALl Interview</th>
+                                <th>Technical Avg</th>
+                                <th>Behavioral Avg</th>
+                                <th>Skills Match</th>
+                            </tr>
+                            <tr>
+                                <td>Cohort 01</td>
+                                <td>Rahul Sharma</td>
+                                <td>rahul.sharma@mastersunion.org</td>
+                                <td>Product Management</td>
+                                <td>04</td>
+                                <td>2 years</td>
+                                <td>
+                                    <p class="t-d">8.2</p>
+                                </td>
+                                <td>75%</td>
+                                <td>82%</td>
+                                <td>
+                                    <div class="skill_mat">
+                                        <a href="#">JavaScript</a><a href="#">MongoDB</a><a href="#">Docker</a><a
+                                            href="#">Kubernetes</a>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Cohort 01</td>
+                                <td>Rahul Sharma</td>
+                                <td>rahul.sharma@mastersunion.org</td>
+                                <td>Product Management</td>
+                                <td>04</td>
+                                <td>2 years</td>
+                                <td>
+                                    <p class="t-d">8.2</p>
+                                </td>
+                                <td>75%</td>
+                                <td>82%</td>
+                                <td>
+                                    <div class="skill_mat">
+                                        <a href="#">JavaScript</a><a href="#">MongoDB</a><a href="#">Docker</a><a
+                                            href="#">Kubernetes</a>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Cohort 01</td>
+                                <td>Rahul Sharma</td>
+                                <td>rahul.sharma@mastersunion.org</td>
+                                <td>Product Management</td>
+                                <td>04</td>
+                                <td>2 years</td>
+                                <td>
+                                    <p class="t-d">8.2</p>
+                                </td>
+                                <td>75%</td>
+                                <td>82%</td>
+                                <td>
+                                    <div class="skill_mat">
+                                        <a href="#">JavaScript</a><a href="#">MongoDB</a><a href="#">Docker</a><a
+                                            href="#">Kubernetes</a>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Cohort 01</td>
+                                <td>Rahul Sharma</td>
+                                <td>rahul.sharma@mastersunion.org</td>
+                                <td>Product Management</td>
+                                <td>04</td>
+                                <td>2 years</td>
+                                <td>
+                                    <p class="t-d">8.2</p>
+                                </td>
+                                <td>75%</td>
+                                <td>82%</td>
+                                <td>
+                                    <div class="skill_mat">
+                                        <a href="#">JavaScript</a><a href="#">MongoDB</a><a href="#">Docker</a><a
+                                            href="#">Kubernetes</a>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Cohort 01</td>
+                                <td>Rahul Sharma</td>
+                                <td>rahul.sharma@mastersunion.org</td>
+                                <td>Product Management</td>
+                                <td>04</td>
+                                <td>2 years</td>
+                                <td>
+                                    <p class="t-d">8.2</p>
+                                </td>
+                                <td>75%</td>
+                                <td>82%</td>
+                                <td>
+                                    <div class="skill_mat">
+                                        <a href="#">JavaScript</a><a href="#">MongoDB</a><a href="#">Docker</a><a
+                                            href="#">Kubernetes</a>
+                                    </div>
+                                </td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+
+</section>

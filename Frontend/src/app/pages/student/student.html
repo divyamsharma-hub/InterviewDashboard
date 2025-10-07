@@ -1,0 +1,822 @@
+<section class="page" *ngIf="currentView === 'page'">
+    <h3>Student Performance Overview</h3>
+    <p>Monitor and analyze student interview performance</p>
+    <div class="student-analysis">
+        <div class="stu-cam">
+            <h4>Student List</h4>
+            <div class="right-cam">
+                <a href="#" class="co-a"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <div class="drop_down" (click)="toggleDropdown()">
+                    <div class="selected">{{ selected }}</div>
+                    <i class="fa-solid" [ngClass]="isOpen ? 'fa-angle-up' : 'fa-angle-down'"></i>
+
+                    <ul class="options" *ngIf="isOpen">
+                        <li *ngFor="let option of options" (click)="selectOption(option); $event.stopPropagation()">
+                            {{ option }}
+                        </li>
+                    </ul>
+                </div>
+                <div class="custom-dropdown" (click)="toggleCustomDropdown()">
+                    <div class="custom-selected">{{ customSelected }}</div>
+                    <i class="fa-solid" [ngClass]="isCustomOpen ? 'fa-angle-up' : 'fa-angle-down'"></i>
+
+                    <ul class="custom-options" *ngIf="isCustomOpen">
+                        <li *ngFor="let option of customOptions"
+                            (click)="selectCustomOption(option); $event.stopPropagation()">
+                            {{ option }}
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="table-container">
+            <table class="student-table">
+                <tr>
+                    <th>Cohort</th>
+                    <th>Roll No.</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Total Sessions</th>
+                    <th>Unique Sessions</th>
+                    <th>Avg Score</th>
+                    <th>Technical Avg</th>
+                    <th>Behavioral Avg</th>
+                    <th>Domain</th>
+                </tr>
+                <tr>
+                    <td>Batch 01</td>
+                    <td> <button (click)="goToPerformance()" class="direct">MU2024001</button></td>
+                    <td>Rahul Sharma</td>
+                    <td>rahul.sharma@mastersunion.org</td>
+                    <td>12</td>
+                    <td>8</td>
+                    <td>75%</td>
+                    <td>75%</td>
+                    <td>82%</td>
+                    <td>Product Management</td>
+                </tr>
+                <tr>
+                    <td>Batch 01</td>
+                    <td><button (click)="goToPerformance()" class="direct">MU2024002</button></td>
+                    <td>Priya Patel</td>
+                    <td>priya.patel@mastersunion.org</td>
+                    <td>15</td>
+                    <td>10</td>
+                    <td>75%</td>
+                    <td>88%</td>
+                    <td>83%</td>
+                    <td>Consulting</td>
+                </tr>
+                <tr>
+                    <td>Batch 01</td>
+                    <td><button (click)="goToPerformance()" class="direct">MU2024003</button></td>
+                    <td>Arjun Singh</td>
+                    <td>arjun.singh@mastersunion.org</td>
+                    <td>8</td>
+                    <td>6</td>
+                    <td>70%</td>
+                    <td>70%</td>
+                    <td>74%</td>
+                    <td>Data & Analytics</td>
+                </tr>
+                <tr>
+                    <td>Batch 01</td>
+                    <td><button (click)="goToPerformance()" class="direct">MU2024003</button></td>
+                    <td>Arjun Singh</td>
+                    <td>arjun.singh@mastersunion.org</td>
+                    <td>8</td>
+                    <td>6</td>
+                    <td>70%</td>
+                    <td>70%</td>
+                    <td>74%</td>
+                    <td>Data & Analytics</td>
+                </tr>
+                <tr>
+                    <td>Batch 01</td>
+                    <td><button (click)="goToPerformance()" class="direct">MU2024003</button></td>
+                    <td>Arjun Singh</td>
+                    <td>arjun.singh@mastersunion.org</td>
+                    <td>8</td>
+                    <td>6</td>
+                    <td>70%</td>
+                    <td>70%</td>
+                    <td>74%</td>
+                    <td>Data & Analytics</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+</section>
+
+<section class="inter_performance" *ngIf="currentView === 'inter'">
+    <h3> <button class="re-turn" (click)="goBackToPage()"><i class="fa-solid fa-angle-left"></i></button>Interview
+        Performance Overview
+        Report Of Rahul Sharma</h3>
+    <p class="student-details"><img
+            src="https://dlvkyia8i4zmz.cloudfront.net/URffSe9fTYGLwopZ1V4p_Frame__11_.png">22/06/2025<span
+            class="student-span">Executive
+            Summary</span></p>
+    <p>This report provides a comprehensive analysis of interview performance metrics for the current
+        period, highlighting key achievements, trends, and areas for improvement.</p>
+    <div class="cards_1">
+        <div class="average__score">
+            <div class="avg__score">
+                <h3>Average Score</h3>
+                <a href="javascript:void(0)" class="span1"><img
+                        src="https://dlvkyia8i4zmz.cloudfront.net/2LysmYHvQVuyCQmsbuts_Group__17_.png"></a>
+            </div>
+            <h3>78%</h3>
+            <p><span>5%</span>from last month</p>
+        </div>
+        <div class="average__score">
+            <div class="avg__score">
+                <h3>Unique Sessions</h3>
+                <a href="javascript:void(0)" class="span2"><img
+                        src="https://dlvkyia8i4zmz.cloudfront.net/LmZSkMiRTvyhxVqU6JpB_Frame__33_.png"></a>
+            </div>
+            <h3>06</h3>
+            <p>Personal best</p>
+        </div>
+        <div class="average__score">
+            <div class="avg__score">
+                <h3>Technical Avg</h3>
+                <a href="javascript:void(0)" class="span3"><img
+                        src="https://dlvkyia8i4zmz.cloudfront.net/pHGvrwShQZeuBl87YzKJ_Group__18_.png"></a>
+            </div>
+            <h3>76%</h3>
+            <p>Across all domains</p>
+        </div>
+        <div class="average__score">
+            <div class="avg__score">
+                <h3>Behavourial Avg</h3>
+                <a href="javascript:void(0)" class="span3"><img
+                        src="https://dlvkyia8i4zmz.cloudfront.net/4KP4oHHHQBiBylXa9yT2_Group__19_.png"></a>
+            </div>
+            <h3>87%</h3>
+            <p>Across all domains</p>
+        </div>
+
+    </div>
+    <div class="sessions">
+        <h4>Session Overview</h4>
+        <p>Click to view all your interview sessions and detailed reports</p>
+        <div class="blanks">
+            <div class="blankboard">
+                <div class="blanks-centre">
+                    <div class="blank-left">
+                        <h4>24</h4>
+                        <p>Total Sessions</p>
+                    </div>
+                    <div class="blanks-right">
+                        <button class="viewall" (click)="goToSessions()">View All</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="insights_1">
+        <div class="insights-1_panel">
+            <p>38% improvement in overall interview scores</p>
+        </div>
+        <div class="insights-1_panel">
+            <p>100% interview completion rate maintained</p>
+        </div>
+        <div class="insights-1_panel">
+            <p>Zero technical issues or cancellations</p>
+        </div>
+        <div class="insights-1_panel">
+            <p>Strong candidate pipeline established</p>
+        </div>
+    </div>
+    <div class="hero-container">
+        <div class="hero">
+            <div class="hero-emp">
+                <img src="https://dlvkyia8i4zmz.cloudfront.net/XMORuHaOTPaSTacYaY4U_Hero_Employee_1.png"
+                    classs="he-img">
+                <h4>Strengths</h4>
+            </div>
+            <ul class="h-list">
+                <li><img src="	https://dlvkyia8i4zmz.cloudfront.net/wKQqPNtJSkircYM81N5w_Vector__10_.png"
+                        class="list-img">Excellent
+                    problem-solving
+                    approach</li>
+                <li><img src="https://dlvkyia8i4zmz.cloudfront.net/wKQqPNtJSkircYM81N5w_Vector__10_.png"
+                        class="list-img">Strong technical
+                    foundation
+                </li>
+                <li><img src="https://dlvkyia8i4zmz.cloudfront.net/wKQqPNtJSkircYM81N5w_Vector__10_.png"
+                        class="list-img">Good code organization
+                </li>
+                <li><img src="https://dlvkyia8i4zmz.cloudfront.net/wKQqPNtJSkircYM81N5w_Vector__10_.png"
+                        class="list-img">Clear logical thinking
+                </li>
+            </ul>
+        </div>
+
+        <div class="hero">
+            <div class="hero-emp">
+                <img src="	https://dlvkyia8i4zmz.cloudfront.net/yJG9t46OQjS8K4svql5x_Product_Development_7.png"
+                    class="he-img">
+                <h4>Areas for
+                    Improvement</h4>
+            </div>
+            <ul class="h-li-1">
+                <li><img src="https://dlvkyia8i4zmz.cloudfront.net/40qJ0CiS66Gl05ohM2Ux_Frame__13_.png"
+                        class="li-img">Practice explaining
+                    complex concepts more concisely</li>
+                <li><img src="https://dlvkyia8i4zmz.cloudfront.net/40qJ0CiS66Gl05ohM2Ux_Frame__13_.png"
+                        class="li-img">Study advanced
+                    optimization techniques</li>
+                <li><img src="https://dlvkyia8i4zmz.cloudfront.net/40qJ0CiS66Gl05ohM2Ux_Frame__13_.png"
+                        class="li-img">Work on time management
+                    during coding</li>
+                <li><img src="https://dlvkyia8i4zmz.cloudfront.net/40qJ0CiS66Gl05ohM2Ux_Frame__13_.png"
+                        class="li-img">Improve API design
+                    patterns knowledge</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="sessions_grid" *ngIf="currentView === 'sessions'">
+    <h3 class="sessions-heading">
+        <button class="ses-btn" (click)="goBackToPerformance()"><i class="fa-solid fa-angle-left"></i></button>
+        Interview Sessions
+    </h3>
+    <p class="sessions-subtitle">View all your interview sessions and access detailed reports</p>
+
+    <div class="sessions-container">
+
+        <div class="session-card">
+
+            <div class="session-top">
+                <h4>Full Stack Developer Interview</h4>
+                <span class="status">COMPLETED</span>
+            </div>
+            <div class="sessions-centre">
+                <div class="sessions_left">
+                    <p class="date"><img src="https://dlvkyia8i4zmz.cloudfront.net/URffSe9fTYGLwopZ1V4p_Frame__11_.png">
+                        22/06/2025</p>
+                    <p class="duration"><img
+                            src="https://dlvkyia8i4zmz.cloudfront.net/ukGuEnKPT9SqikXTLYCQ_Frame__12_.png"> 45 min</p>
+                    <p class="type"><img src="https://dlvkyia8i4zmz.cloudfront.net/40qJ0CiS66Gl05ohM2Ux_Frame__13_.png">
+                        Technical</p>
+                </div>
+                <div class="score-circle">
+                    <div class="circle">
+                        <svg viewBox="0 0 36 36">
+                            <path class="bg" d="M18 2.0845
+              a 15.9155 15.9155 0 0 1 0 31.831
+              a 15.9155 15.9155 0 0 1 0 -31.831" />
+                            <path class="progress" stroke-dasharray="78, 100" d="M18 2.0845
+              a 15.9155 15.9155 0 0 1 0 31.831
+              a 15.9155 15.9155 0 0 1 0 -31.831" />
+                        </svg>
+                        <div class="score-text">78%<br><span>Your Score</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="session-bottom">
+                <button class="tag">Development</button>
+                <button class="view-report" (click)="goToM2()">View Report <i
+                        class="fa-solid fa-angle-right"></i></button>
+            </div>
+        </div>
+
+
+        <div class="session-card">
+            <div class="session-top">
+                <h4>Full Stack Developer Interview</h4>
+                <span class="status">COMPLETED</span>
+            </div>
+            <div class="sessions-centre">
+                <div class="sessions_left">
+                    <p class="date"><img src="https://dlvkyia8i4zmz.cloudfront.net/URffSe9fTYGLwopZ1V4p_Frame__11_.png">
+                        22/06/2025</p>
+                    <p class="duration"><img
+                            src="https://dlvkyia8i4zmz.cloudfront.net/ukGuEnKPT9SqikXTLYCQ_Frame__12_.png"> 45 min</p>
+                    <p class="type"><img src="https://dlvkyia8i4zmz.cloudfront.net/40qJ0CiS66Gl05ohM2Ux_Frame__13_.png">
+                        Technical</p>
+                </div>
+                <div class="score-circle">
+                    <div class="circle">
+                        <svg viewBox="0 0 36 36">
+                            <path class="bg" d="M18 2.0845
+              a 15.9155 15.9155 0 0 1 0 31.831
+              a 15.9155 15.9155 0 0 1 0 -31.831" />
+                            <path class="progress" stroke-dasharray="78, 100" d="M18 2.0845
+              a 15.9155 15.9155 0 0 1 0 31.831
+              a 15.9155 15.9155 0 0 1 0 -31.831" />
+                        </svg>
+                        <div class="score-text">78%<br><span>Your Score</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="session-bottom">
+                <button class="tag">Development</button>
+                <button class="view-report" (click)="goToM2()">View Report <i
+                        class="fa-solid fa-angle-right"></i></button>
+            </div>
+        </div>
+        <div class="session-card">
+            <div class="session-top">
+                <h4>Full Stack Developer Interview</h4>
+                <span class="status">COMPLETED</span>
+            </div>
+            <div class="sessions-centre">
+                <div class="sessions_left">
+                    <p class="date"><img src="https://dlvkyia8i4zmz.cloudfront.net/URffSe9fTYGLwopZ1V4p_Frame__11_.png">
+                        22/06/2025</p>
+                    <p class="duration"><img
+                            src="https://dlvkyia8i4zmz.cloudfront.net/ukGuEnKPT9SqikXTLYCQ_Frame__12_.png"> 45 min</p>
+                    <p class="type"><img src="https://dlvkyia8i4zmz.cloudfront.net/40qJ0CiS66Gl05ohM2Ux_Frame__13_.png">
+                        Technical</p>
+                </div>
+                <div class="score-circle">
+                    <div class="circle">
+                        <svg viewBox="0 0 36 36">
+                            <path class="bg" d="M18 2.0845
+              a 15.9155 15.9155 0 0 1 0 31.831
+              a 15.9155 15.9155 0 0 1 0 -31.831" />
+                            <path class="progress" stroke-dasharray="78, 100" d="M18 2.0845
+              a 15.9155 15.9155 0 0 1 0 31.831
+              a 15.9155 15.9155 0 0 1 0 -31.831" />
+                        </svg>
+                        <div class="score-text">78%<br><span>Your Score</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="session-bottom">
+                <button class="tag">Development</button>
+                <button class="view-report" (click)="goToM2()">View Report <i
+                        class="fa-solid fa-angle-right"></i></button>
+            </div>
+        </div>
+        <div class="session-card">
+            <div class="session-top">
+                <h4>Full Stack Developer Interview</h4>
+                <span class="status">COMPLETED</span>
+            </div>
+            <div class="sessions-centre">
+                <div class="sessions_left">
+                    <p class="date"><img src="https://dlvkyia8i4zmz.cloudfront.net/URffSe9fTYGLwopZ1V4p_Frame__11_.png">
+                        22/06/2025</p>
+                    <p class="duration"><img
+                            src="https://dlvkyia8i4zmz.cloudfront.net/ukGuEnKPT9SqikXTLYCQ_Frame__12_.png"> 45 min</p>
+                    <p class="type"><img src="https://dlvkyia8i4zmz.cloudfront.net/40qJ0CiS66Gl05ohM2Ux_Frame__13_.png">
+                        Technical</p>
+                </div>
+                <div class="score-circle">
+                    <div class="circle">
+                        <svg viewBox="0 0 36 36">
+                            <path class="bg" d="M18 2.0845
+              a 15.9155 15.9155 0 0 1 0 31.831
+              a 15.9155 15.9155 0 0 1 0 -31.831" />
+                            <path class="progress" stroke-dasharray="78, 100" d="M18 2.0845
+              a 15.9155 15.9155 0 0 1 0 31.831
+              a 15.9155 15.9155 0 0 1 0 -31.831" />
+                        </svg>
+                        <div class="score-text">78%<br><span>Your Score</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="session-bottom">
+                <button class="tag">Development</button>
+                <button class="view-report" (click)="goToM2()">View Report <i
+                        class="fa-solid fa-angle-right"></i></button>
+            </div>
+        </div>
+        <div class="session-card">
+            <div class="session-top">
+                <h4>Full Stack Developer Interview</h4>
+                <span class="status">COMPLETED</span>
+            </div>
+            <div class="sessions-centre">
+                <div class="sessions_left">
+                    <p class="date"><img src="https://dlvkyia8i4zmz.cloudfront.net/URffSe9fTYGLwopZ1V4p_Frame__11_.png">
+                        22/06/2025</p>
+                    <p class="duration"><img
+                            src="https://dlvkyia8i4zmz.cloudfront.net/ukGuEnKPT9SqikXTLYCQ_Frame__12_.png"> 45 min</p>
+                    <p class="type"><img src="https://dlvkyia8i4zmz.cloudfront.net/40qJ0CiS66Gl05ohM2Ux_Frame__13_.png">
+                        Technical</p>
+                </div>
+                <div class="score-circle">
+                    <div class="circle">
+                        <svg viewBox="0 0 36 36">
+                            <path class="bg" d="M18 2.0845
+              a 15.9155 15.9155 0 0 1 0 31.831
+              a 15.9155 15.9155 0 0 1 0 -31.831" />
+                            <path class="progress" stroke-dasharray="78, 100" d="M18 2.0845
+              a 15.9155 15.9155 0 0 1 0 31.831
+              a 15.9155 15.9155 0 0 1 0 -31.831" />
+                        </svg>
+                        <div class="score-text">78%<br><span>Your Score</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="session-bottom">
+                <button class="tag">Development</button>
+                <button class="view-report" (click)="goToM2()">View Report <i
+                        class="fa-solid fa-angle-right"></i></button>
+            </div>
+        </div>
+        <div class="session-card">
+            <div class="session-top">
+                <h4>Full Stack Developer Interview</h4>
+                <span class="status">COMPLETED</span>
+            </div>
+            <div class="sessions-centre">
+                <div class="sessions_left">
+                    <p class="date"><img src="https://dlvkyia8i4zmz.cloudfront.net/URffSe9fTYGLwopZ1V4p_Frame__11_.png">
+                        22/06/2025</p>
+                    <p class="duration"><img
+                            src="https://dlvkyia8i4zmz.cloudfront.net/ukGuEnKPT9SqikXTLYCQ_Frame__12_.png"> 45 min</p>
+                    <p class="type"><img src="https://dlvkyia8i4zmz.cloudfront.net/40qJ0CiS66Gl05ohM2Ux_Frame__13_.png">
+                        Technical</p>
+                </div>
+                <div class="score-circle">
+                    <div class="circle">
+                        <svg viewBox="0 0 36 36">
+                            <path class="bg" d="M18 2.0845
+              a 15.9155 15.9155 0 0 1 0 31.831
+              a 15.9155 15.9155 0 0 1 0 -31.831" />
+                            <path class="progress" stroke-dasharray="78, 100" d="M18 2.0845
+              a 15.9155 15.9155 0 0 1 0 31.831
+              a 15.9155 15.9155 0 0 1 0 -31.831" />
+                        </svg>
+                        <div class="score-text">78%<br><span>Your Score</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="session-bottom">
+                <button class="tag">Development</button>
+                <button class="view-report" (click)="goToM2()">View Report <i
+                        class="fa-solid fa-angle-right"></i></button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<main class="m2" *ngIf="currentView === 'm2'">
+    <section class="pop__up">
+        <h2><button class="g_o-back" (click)="goBackToSessions()"><i class="fa-solid fa-angle-left"></i></button>Rahul
+            Sharma</h2>
+        <div class="interview__performance">
+            <h3>Full Stack Developer Interview</h3>
+            <img src="	https://dlvkyia8i4zmz.cloudfront.net/8EFBYIzsSBiq1xHMpTrO_Group__14_.png" class="fr-img">
+        </div>
+        <div class="interview-line">
+            <p class="lines"><img src="https://dlvkyia8i4zmz.cloudfront.net/URffSe9fTYGLwopZ1V4p_Frame__11_.png"
+                    class="inter-img"><span class="lin">06/15/2025</span>
+            </p>
+            <p class="lines"> <img src="https://dlvkyia8i4zmz.cloudfront.net/ukGuEnKPT9SqikXTLYCQ_Frame__12_.png"
+                    class="inter-img"><span class="lin">45
+                    min</span></p>
+            <p class="lines"><img src="https://dlvkyia8i4zmz.cloudfront.net/40qJ0CiS66Gl05ohM2Ux_Frame__13_.png"
+                    class="intrer-img"><span class="lin">Technical</span>
+            </p>
+            <span class="tilt">Development</span>
+        </div>
+    </section>
+    <section class="blanks">
+        <div class="blankboard_1">
+            <p>95%</p>
+            <span>Overall Score</span>
+        </div>
+    </section>
+    <section class="tab-container">
+
+        <input type="radio" name="view_tab" id="tab-summary" checked>
+        <input type="radio" name="view_tab" id="tab-insights">
+
+        <div class="tab-header">
+            <label for="tab-summary" class="tab-btn">Your Summary</label>
+            <label for="tab-insights" class="tab-btn">Detailed Insights</label>
+        </div>
+
+
+        <div class="tab-body">
+            <div class="tab-4-panel summary-panel">
+                <section class="summary">
+                    <div class="summaryboard">
+                        <div class="still">
+                            <h4>Performance Summary</h4>
+                            <p>Continue building on your strong technical foundation while focusing on
+                                communication
+                                and optimization skills to reach the next level.</p>
+                        </div>
+                        <div class="covers">
+                            <div class="outer-left">
+                                <div class="left_cover">
+                                    <div class="w.r">
+                                        <h4>Your Overall Score</h4>
+                                        <img src="https://dlvkyia8i4zmz.cloudfront.net/rzCDZal8Q7SkCiEsdkpX_Group_26.png"
+                                            class="cover-img">
+                                    </div>
+                                    <p>You demonstrated a need for much clearer communication, as the response
+                                        was
+                                        mostly irrelevant. A need for much more structured problem-solving, as
+                                        the
+                                        approach was irrelevant. A need for significant improvement in technical
+                                        knowledge, as the response was mostly missing. A need for significant
+                                        improvement in time management, as the response lacked timeliness.</p>
+                                </div>
+                            </div>
+                            <div class="outer-left">
+                                <div class="right_cover">
+                                    <div class="C1">
+                                        <h4>7/10</h4>
+                                        <p>Communication Skiils</p>
+                                    </div>
+                                    <div class="C1">
+                                        <h4>7/10</h4>
+                                        <p>Technical Skiils</p>
+                                    </div>
+                                    <div class="C1">
+                                        <h4>8/10</h4>
+                                        <p>Problem Solving Skiils</p>
+                                    </div>
+                                    <div class="C1">
+                                        <h4>9/10</h4>
+                                        <p>Time Management</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="slide-cards">
+                            <div class="cart">
+                                <div class="cart-cover">
+                                    <img src="https://dlvkyia8i4zmz.cloudfront.net/tiJ8EFywRcyMPQ04GilT_Component_1.png"
+                                        class="s-c-img">
+                                    <div class="ex">
+                                        <h5>4 WPM</h5>
+                                        <p>Optimal range</p>
+                                        <p>120-150 WPM</p>
+                                    </div>
+                                </div>
+                                <h5>Speed</h5>
+                                <p>Your speed is below the desired range.</p>
+                            </div>
+                            <div class="cart1">
+                                <div class="cart-cover-1">
+                                    <h5>412Hz</h5>
+                                    <p>Pitch Stablity</p>
+                                    <p>Inconsistent</p>
+                                    <img src="https://dlvkyia8i4zmz.cloudfront.net/3IQ21BQRY2lg1vd33kAd_Container.png"
+                                        class="s-c-img">
+                                </div>
+                                <h5>Pitch</h5>
+                                <p>Receive detailed analysis and improvement suggestions</p>
+                            </div>
+                            <div class="cart2">
+                                <div class="cart-cover-2">
+                                    <p>Filter Count</p>
+                                    <h5>26</h5>
+                                    <div class="cart-g-container">
+                                        <div class="gauge">
+                                            <div class="gauge__fill"></div>
+                                            <div class="gauge__cover">26</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <h5>Filler Words</h5>
+                                <p>Receive detailed analysis and improvement suggestions</p>
+                            </div>
+                        </div>
+                        <div class="alignment">
+                            <div class="a-container">
+                                <div class="align-card">
+                                    <img src="https://dlvkyia8i4zmz.cloudfront.net/Ug6hCahS5meUNWA8JJLg_Working_1.png"
+                                        class="a-img">
+                                    <h4>Shoulder Alignment</h4>
+                                    <p>Conduct mock interviews with our AI avatar interviewer</p>
+                                </div>
+                                <div class="align-card1">
+                                    <img src="https://dlvkyia8i4zmz.cloudfront.net/z983sYeiSh6ugf7R8LOJ_Office_Work.png"
+                                        class="a2">
+                                    <h4>Centre of Screen</h4>
+                                    <p>Receive detailed analysis and improvement suggestions</p>
+                                </div>
+                                <div class="align-card1">
+                                    <img src="https://dlvkyia8i4zmz.cloudfront.net/AkMAz5IKRgmtArvig16f_Working_4.png"
+                                        class="a2">
+                                    <h4>Eye Contact</h4>
+                                    <p>Receive detailed analysis and improvement suggestions</p>
+                                </div>
+                                <div class="align-card1">
+                                    <img src="	https://dlvkyia8i4zmz.cloudfront.net/CpdNOE6UQKi1O5q0vHl9_Frame_1707479473.png"
+                                        class="a2">
+                                    <h4>Distance from
+                                        screen</h4>
+                                    <p>You're too close or too far from the screen, which can be
+                                        distracting. Aim
+                                        for a comfortable distance.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="hero-container">
+                            <div class="hero">
+                                <div class="in-hero">
+                                    <div class="hero-emp">
+                                        <img src="https://dlvkyia8i4zmz.cloudfront.net/XMORuHaOTPaSTacYaY4U_Hero_Employee_1.png"
+                                            classs="he-img">
+                                        <h4>Strengths</h4>
+                                    </div>
+                                    <ul class="h-list">
+                                        <li><img src="https://dlvkyia8i4zmz.cloudfront.net/wKQqPNtJSkircYM81N5w_Vector__10_.png"
+                                                class="list-img">Excellent
+                                            problem-solving
+                                            approach</li>
+                                        <li><img src="https://dlvkyia8i4zmz.cloudfront.net/wKQqPNtJSkircYM81N5w_Vector__10_.png"
+                                                class="list-img">Strong
+                                            technical
+                                            foundation
+                                        </li>
+                                        <li><img src="https://dlvkyia8i4zmz.cloudfront.net/wKQqPNtJSkircYM81N5w_Vector__10_.png"
+                                                class="list-img">Good code
+                                            organization
+                                        </li>
+                                        <li><img src="https://dlvkyia8i4zmz.cloudfront.net/wKQqPNtJSkircYM81N5w_Vector__10_.png"
+                                                class="list-img">Clear logical
+                                            thinking
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="hero">
+                                <div class="in-hero">
+                                    <div class="hero-emp">
+                                        <img src="https://dlvkyia8i4zmz.cloudfront.net/yJG9t46OQjS8K4svql5x_Product_Development_7.png"
+                                            class="he-img">
+                                        <h4>Areas for
+                                            Improvement</h4>
+                                    </div>
+                                    <ul class="h-li-1">
+                                        <li><img src="https://dlvkyia8i4zmz.cloudfront.net/40qJ0CiS66Gl05ohM2Ux_Frame__13_.png"
+                                                class="li-img">Practice
+                                            explaining
+                                            complex concepts more concisely</li>
+                                        <li><img src="https://dlvkyia8i4zmz.cloudfront.net/40qJ0CiS66Gl05ohM2Ux_Frame__13_.png"
+                                                class="li-img">Study advanced
+                                            optimization techniques</li>
+                                        <li><img src="https://dlvkyia8i4zmz.cloudfront.net/40qJ0CiS66Gl05ohM2Ux_Frame__13_.png"
+                                                class="li-img">Work on time
+                                            management
+                                            during coding</li>
+                                        <li><img src="https://dlvkyia8i4zmz.cloudfront.net/40qJ0CiS66Gl05ohM2Ux_Frame__13_.png"
+                                                class="li-img">Improve API design
+                                            patterns knowledge</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            <div class="tab-4-panel insights-panel">
+                <section class="insights">
+                    <div class="still">
+                        <h4>Performance Summary</h4>
+                        <p>Continue building on your strong technical foundation while focusing on
+                            communication
+                            and optimization skills to reach the next level.</p>
+                    </div>
+                    <div class="sums">
+                        <img src="https://dlvkyia8i4zmz.cloudfront.net/c2HXO1kgTE6vJkMrjacE_Sub_Container.png"
+                            class="sums-img">
+                        <div class="pitch">
+                            <div id="progressBar">
+                                <a *ngFor="let step of steps; let i = index" (click)="setActiveStep(i)"
+                                    [ngClass]="{ 'active': isStepActive(i) }">
+                                    {{ step }}
+                                </a>
+                            </div>
+
+                            <h3>How do you handle tight deadlines and prioritize your workload to ensure you
+                                meet
+                                them?</h3>
+                            <div class="cal-cover">
+                                <div class="calendar-1">
+                                    <img src="https://dlvkyia8i4zmz.cloudfront.net/URffSe9fTYGLwopZ1V4p_Frame__11_.png">
+                                    Completed on
+                                </div>
+                                <div class="calendar-1">
+                                    <img
+                                        src="https://dlvkyia8i4zmz.cloudfront.net/WKX3X38hRqGv3W31wrGj_Component_2.png">
+                                    <span>Completed within</span>
+                                    <p>0 minutes
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="g1">
+                        <div class="g1-card">
+                            <h5>Your Answer Transcription</h5>
+                            <p>from past 7 year I am working as a software developer started from technology
+                                and now
+                                I am working as a developer</p>
+                        </div>
+                        <div class="g1-card">
+                            <h5>Refined Answer</h5>
+                            <p>I have been working as a Software Developer for the past 7 years. I started
+                                my career
+                                focusing on [specific technology or programming language], where I developed
+                                [mention any notable projects or contributions]. Currently, I am working
+                                with
+                                [current technology or framework], and I have successfully [describe any
+                                achievements or responsibilities]. This experience has equipped me with a
+                                strong
+                                foundation in software development and problem-solving skills.</p>
+                        </div>
+                        <div class="g2-card">
+                            <h3>8/10</h3>
+                            <h5>AI Score & Feedback</h5>
+                            <p>Your response provides a brief mention of your experience, but it lacks
+                                detail and
+                                clarity. It would be beneficial to elaborate on specific technologies you've
+                                worked
+                                with, projects you've contributed to, and any relevant achievements. This
+                                will help
+                                demonstrate your expertise and alignment with the Software Developer role.
+                            </p>
+                        </div>
+                        <div class="g2-card">
+                            <h3>8/10</h3>
+                            <h5>Admin Score & Feedback</h5>
+                            <p>Your response provides a brief mention of your experience, but it lacks
+                                detail and
+                                clarity. It would be beneficial to elaborate on specific technologies you've
+                                worked
+                                with, projects you've contributed to, and any relevant achievements. This
+                                will help
+                                demonstrate your expertise and alignment with the Software Developer role.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="hero-container">
+                        <div class="hero">
+                            <div class="hero-emp">
+                                <img src="https://dlvkyia8i4zmz.cloudfront.net/XMORuHaOTPaSTacYaY4U_Hero_Employee_1.png"
+                                    classs="he-img">
+                                <h4>Strengths</h4>
+                            </div>
+                            <ul class="h-list">
+                                <li><img src="https://dlvkyia8i4zmz.cloudfront.net/wKQqPNtJSkircYM81N5w_Vector__10_.png"
+                                        class="list-img">Excellent
+                                    problem-solving
+                                    approach</li>
+                                <li><img src="https://dlvkyia8i4zmz.cloudfront.net/wKQqPNtJSkircYM81N5w_Vector__10_.png"
+                                        class="list-img">Strong technical
+                                    foundation
+                                </li>
+                                <li><img src="https://dlvkyia8i4zmz.cloudfront.net/wKQqPNtJSkircYM81N5w_Vector__10_.png"
+                                        class="list-img">Good code
+                                    organization
+                                </li>
+                                <li><img src="https://dlvkyia8i4zmz.cloudfront.net/wKQqPNtJSkircYM81N5w_Vector__10_.png"
+                                        class="list-img">Clear logical
+                                    thinking
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="hero">
+                            <div class="hero-emp">
+                                <img src="https://dlvkyia8i4zmz.cloudfront.net/yJG9t46OQjS8K4svql5x_Product_Development_7.png"
+                                    class="he-img">
+                                <h4>Areas for
+                                    Improvement</h4>
+                            </div>
+                            <ul class="h-li-1">
+                                <li><img src="https://dlvkyia8i4zmz.cloudfront.net/40qJ0CiS66Gl05ohM2Ux_Frame__13_.png"
+                                        class="li-img">Practice explaining
+                                    complex concepts more concisely</li>
+                                <li><img src="https://dlvkyia8i4zmz.cloudfront.net/40qJ0CiS66Gl05ohM2Ux_Frame__13_.png"
+                                        class="li-img">Study advanced
+                                    optimization techniques</li>
+                                <li><img src="https://dlvkyia8i4zmz.cloudfront.net/40qJ0CiS66Gl05ohM2Ux_Frame__13_.png"
+                                        class="li-img">Work on time
+                                    management
+                                    during coding</li>
+                                <li><img src="https://dlvkyia8i4zmz.cloudfront.net/40qJ0CiS66Gl05ohM2Ux_Frame__13_.png"
+                                        class="li-img">Improve API design
+                                    patterns knowledge</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </section>
+            </div>
+        </div>
+    </section>
+</main>

@@ -1,0 +1,104 @@
+/* Sidebar default */
+
+aside.sidebar {
+    border-right: 0.5px solid #2F2B56;
+    max-width: 174px;
+    height: 80vh;
+    transition: width 0.3s ease;
+    overflow: hidden;
+    font-family: 'Instrument Sans', sans-serif;
+    position: relative;
+    padding: 20px 0 0 0;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    font-size: 12px;
+    margin-right: 5px;
+}
+
+.sidebar nav label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    color: white;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.3s ease;
+}
+
+.nav-icon path {
+    fill: #888; 
+}
+
+.side-icon {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    transition: justify-content 0.3s ease;
+}
+
+a.active .nav-icon path {
+    fill: #F0BC39;
+}
+
+a.active {
+    color: #F0BC39;
+    font-size: 12px;
+    background: #16142A;
+    border: none;
+    border-radius: 10px;   
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+    padding: 10px;
+    width: 100%;
+    white-space: pre;
+}
+.collapse-btn {
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+svg.nav-icon {
+    min-width: 18px;
+    min-height: 18px;
+}
+aside.sidebar.collapsed {
+    max-width: 50px; 
+}
+
+aside.sidebar.collapsed span{
+    display:none
+}
+aside.sidebar span{
+    text-align: inherit;
+    white-space: wrap;
+}
+
+aside.sidebar.collapsed nav label .side-icon {
+    justify-content: center; 
+    width: 100%;
+}
+
+aside.sidebar.collapsed a.active .side-icon {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+/* Remove blue highlight on click or focus */
+a, label {
+    outline: none; /* Remove the default outline */
+    -webkit-tap-highlight-color: transparent; /* Chrome/Safari tap highlight */
+}
+
+a:focus, a:active, label:focus, label:active {
+      color: #F0BC39;/* keep text color unchanged */
+}

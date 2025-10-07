@@ -1,0 +1,243 @@
+<section class="page" *ngIf="!showMainCohort">
+    <div class="c-head">
+    <h3>Cohort Performance</h3>
+    <p>Some cohort performance data here.</p>
+    </div>
+    <div class="cards-1">
+        <div class="average_slide">
+            <div class="average__score-1">
+                <div class="avg__score-1">
+                    <h3>Average Score</h3>
+                    <a href="javascript:void(0)" class="span1">
+                        <i class="fa-solid fa-users"></i>
+                    </a>
+                </div>
+                <h3>78%</h3>
+                <p><span>5%</span>from last month</p>
+            </div>
+        </div>
+        <div class="average_slide">
+            <div class="average__score-1">
+                <div class="avg__score-1">
+                    <h3>Highest Score</h3>
+                    <a href="javascript:void(0)" class="span2">
+                        <img src=" https://dlvkyia8i4zmz.cloudfront.net/k3EPZSWRCqtPfmX0s4Ip_Frame__31_.png">
+                    </a>
+                </div>
+                <h3>92%</h3>
+                <p>Personal best</p>
+            </div>
+        </div>
+        <div class="average_slide">
+            <div class="average__score-1">
+                <div class="avg__score-1">
+                    <h3>Total Interviews</h3>
+                    <a href="javascript:void(0)" class="span3"><img
+                            src="	https://dlvkyia8i4zmz.cloudfront.net/2LysmYHvQVuyCQmsbuts_Group__17_.png"></a>
+                </div>
+                <h3>15</h3>
+                <p>Across all domains</p>
+            </div>
+        </div>
+        <div class="average_slide">
+            <div class="average__score-1">
+                <div class="avg__score-1">
+                    <h3>Total Interviews</h3>
+                    <a href="javascript:void(0)" class="span4"><img
+                            src="https://dlvkyia8i4zmz.cloudfront.net/AmMSy71GRxKorKziyfGG_Frame__32_.png"></a>
+                </div>
+                <h3>15</h3>
+                <p>Across all domains</p>
+            </div>
+        </div>
+
+    </div>
+
+    <section class="cohort-sec">
+        <div class="coat">
+            <h4>All Cohorts</h4>
+            <a href="#" class="co-a"><i class="fa-solid fa-magnifying-glass"></i></a>
+        </div>
+        <div class="cohort-content">
+            <div class="Cohort-card">
+                <h4>MBA 2024-Batch 1</h4>
+                <ul class="cohort_list">
+                    <li>
+                        <p> Students</p>
+                        <h5>45</h5>
+                    </li>
+                    <li>
+                        <p>Avg Score</p>
+                        <h5>82%</h5>
+                    </li>
+                    <li>
+                        <p>Total Interviews</p>
+                        <h5>20</h5>
+                    </li>
+                </ul>
+
+
+                 <button class="cohort-btn" (click)="openMainCohort()">
+    View Detail <i class="fa-solid fa-angle-right"></i>
+  </button>
+
+            </div>
+            <div class="Cohort-card">
+                <h4>MBA 2024-Batch 1</h4>
+                <ul class="cohort_list">
+                    <li>
+                        <p> Students</p>
+                        <h5>45</h5>
+                    </li>
+                    <li>
+                        <p>Avg Score</p>
+                        <h5>82%</h5>
+                    </li>
+                    <li>
+                        <p>Total Interviews</p>
+                        <h5>20</h5>
+                    </li>
+                </ul>
+
+
+               <button class="cohort-btn" (click)="openMainCohort()">
+    View Detail <i class="fa-solid fa-angle-right"></i>
+  </button>
+
+            </div>
+            <div class="Cohort-card">
+                <h4>MBA 2024-Batch 1</h4>
+                <ul class="cohort_list">
+                    <li>
+                        <p> Students</p>
+                        <h5>45</h5>
+                    </li>
+                    <li>
+                        <p>Avg Score</p>
+                        <h5>82%</h5>
+                    </li>
+                    <li>
+                        <p>Total Interviews</p>
+                        <h5>20</h5>
+                    </li>
+                </ul>
+
+
+                  <button class="cohort-btn" (click)="openMainCohort()">
+    View Detail <i class="fa-solid fa-angle-right"></i>
+  </button>
+            </div>
+        </div>
+    </section>
+</section>
+
+<main class="main-cohort" *ngIf="showMainCohort">
+
+    <h2>  <button class="main-return-btn" (click)="goBack()"><i class="fa-solid fa-angle-left"></i></button> MBA 2024 - Batch 1
+    </h2>
+    <div class="cohort-head">
+        <div class="left-head">
+            <a href="#"><img src="	https://dlvkyia8i4zmz.cloudfront.net/URffSe9fTYGLwopZ1V4p_Frame__11_.png">2024-27</a>
+            <a href="#"><i class="fa-solid fa-users"></i>40 Students</a>
+        </div>
+        <div class="right-head">
+            <a href="#" class="co-a"><i class="fa-solid fa-magnifying-glass"></i></a>
+
+        </div>
+    </div>
+    <table class="cohort-table" style="width: 100%;">
+        <tr>
+            <th>Roll no.</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Total Sessions</th>
+            <th>Unique Sessions</th>
+            <th>Avg Sessions</th>
+            <th>Technical Avg</th>
+            <th>Behavioral Avg</th>
+            <th>Domain</th>
+            <th>Action</th>
+        </tr>
+        <tr>
+            <td>MU2024001</td>
+            <td>Rahul Sharma</td>
+            <td>rahul.sharma@mastersunion.org</td>
+            <td>12</td>
+            <td>8</td>
+            <td>75%</td>
+            <td>75%</td>
+            <td>82%</td>
+            <td>Product Management</td>
+            <td>View</td>
+        </tr>
+        <tr>
+            <td>MU2024002</td>
+            <td>Priya Patel</td>
+            <td>priya.patel@mastersunion.org</td>
+            <td>15</td>
+            <td>10</td>
+            <td>75%</td>
+            <td>88%</td>
+            <td>83%</td>
+            <td>Consulting</td>
+            <td>View</td>
+        </tr>
+        <tr>
+            <td>MU2024003</td>
+            <td>Arjun Singh</td>
+            <td>arjun.singh@mastersunion.org</td>
+            <td>8</td>
+            <td>6</td>
+            <td>70%</td>
+            <td>70%</td>
+            <td>74%</td>
+            <td>Data & Analytics</td>
+            <td>View</td>
+        </tr>
+        <tr>
+            <td>MU2024003</td>
+            <td>Arjun Singh</td>
+            <td>arjun.singh@mastersunion.org</td>
+            <td>8</td>
+            <td>6</td>
+            <td>70%</td>
+            <td>70%</td>
+            <td>74%</td>
+            <td>Data & Analytics</td>
+            <td>View</td>
+        </tr>
+        <tr>
+            <td>MU2024003</td>
+            <td>Arjun Singh</td>
+            <td>arjun.singh@mastersunion.org</td>
+            <td>8</td>
+            <td>6</td>
+            <td>70%</td>
+            <td>70%</td>
+            <td>74%</td>
+            <td>Data & Analytics</td>
+            <td>View</td>
+        </tr>
+        <tr>
+            <td>MU2024003</td>
+            <td>Arjun Singh</td>
+            <td>arjun.singh@mastersunion.org</td>
+            <td>8</td>
+            <td>6</td>
+            <td>70%</td>
+            <td>70%</td>
+            <td>74%</td>
+            <td>Data & Analytics</td>
+            <td>View</td>
+        </tr>
+    </table>
+    <div class="Guide-pagination">
+        <a href="#" class="guide-a"><i class="fa-solid fa-angle-left"></i></a>
+        <a href="#">1</a>
+        <a class="active" href="#">2</a>
+        <a href="#">...</a>
+        <a href="#">9</a>
+        <a href="#">10</a>
+        <a href="#" class="guide-a"><i class="fa-solid fa-angle-right"></i></a>
+    </div>
+</main>

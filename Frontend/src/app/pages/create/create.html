@@ -1,0 +1,308 @@
+<div class="maintain">
+<main class="main_1">
+        <div class="setup-container">
+            <div class="set_up_new">
+            <div class="setup-head">
+           <h2> <button class="new_btn" (click)="goBack()"><i class="fa-solid fa-angle-left"></i> </button> New Interview Setup</h2>
+            <p class="subtitle">Configure your mock interview session</p>
+            </div>
+
+<div class="pagination" id="progressBar">
+
+  <div class="step-item" [class.active]="currentStep >= 1">
+    <div class="circle"><i class="fa-solid fa-briefcase"></i></div>
+    <span>Job</span>
+  </div>
+
+
+  <div class="line" [class.active]="currentStep === 2"></div>
+
+
+  <div class="step-item" [class.active]="currentStep === 2">
+    <div class="circle"><i class="fa-solid fa-file-arrow-up"></i></div>
+    <span>Upload</span>
+  </div>
+</div>
+</div>
+
+
+            <!-- Step 1 -->
+           <div class="form-container step step-1" [class.active]="currentStep === 1">
+                <form class="form-card">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label>Company Name</label>
+                            <input type="text" placeholder="e.g., Amazon, McKinsey, Google" />
+                        </div>
+                        <div class="form-group">
+                            <label>Role/Position</label>
+                            <input type="text" placeholder="e.g., Product Manager, Consultant" />
+                        </div>
+
+                        <div class="form-group">
+                            <label>Domain</label>
+                <div class="drop_down" (click)="toggleDropdown()">
+                    <div class="selected">{{ selected }}</div>
+                    <i class="fa-solid" [ngClass]="isOpen ? 'fa-angle-up' : 'fa-angle-down'"></i>
+
+                    <ul class="options" *ngIf="isOpen">
+                        <li *ngFor="let option of options" (click)="selectOption(option); $event.stopPropagation()">
+                            {{ option }}
+                        </li>
+                    </ul>
+                </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Interview Type</label>
+                <div class="custom-dropdown" (click)="toggleCustomDropdown()">
+                    <div class="custom-selected">{{ customSelected }}</div>
+                    <i class="fa-solid" [ngClass]="isCustomOpen ? 'fa-angle-up' : 'fa-angle-down'"></i>
+
+                    <ul class="custom-options" *ngIf="isCustomOpen">
+                        <li *ngFor="let option of customOptions"
+                            (click)="selectCustomOption(option); $event.stopPropagation()">
+                            {{ option }}
+                        </li>
+                    </ul>
+                </div>
+                        </div>
+                    </div>
+                </form>
+               <button class="next-btn" (click)="goNextStep()">Next</button>
+            </div>
+
+            <!-- Step 2 -->
+           <div class="form-container step step-2" [class.active]="currentStep === 2">
+                <form class="form-card-1">
+                    <div class="form-grid-1">
+                        <div class="form-group-1">
+                            <label class="form-label">JD Upload
+                                <p>Upload JD for personalized question generation</p>
+                            </label>
+
+
+                            <input type="file" id="jdUpload" />
+
+
+                            <label for="jdUpload" class="substitue">
+                                <img src="https://dlvkyia8i4zmz.cloudfront.net/UWe9pTRPTEexklPlmiv1_cloud_add.png" class="cold">
+                                <p>Choose a file or drag & drop it here</p>
+                                <p>JPEG, PNG & PDF formats, up to 2 MB</p>
+                            </label>
+                        </div>
+
+                        <div class="form-group-2">
+                            <label class="form-label">or
+                                <p>Provide job description details to help generate personalized questions.</p>
+                            </label>
+                            <textarea placeholder="Write Here" class="area"></textarea>
+                        </div>
+                    </div>
+                </form>
+                <div class="last">
+                   <button class="prev-btn" (click)="goPrevStep()">Back</button>
+                    <button class="submit-btn">Done</button>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+    <main class="main_2" style="display:none;">
+        <div class="main_2-head">
+        <h2>
+            <i class="fa-solid fa-angle-left back-btn"></i> New Interview Setup
+        </h2>
+        <p>Configure your mock interview session</p>
+    </div>
+
+        <div class="schedule_container">
+            <h4>Schedule Interviews</h4>
+            <p>Configure your mock interview session</p>
+
+            <input type="radio" name="tab" id="tab1" checked>
+            <input type="radio" name="tab" id="tab2">
+
+            <div class="image-side">
+                <label for="tab1" class="image-card">
+                    <img src="pictures/People (1) 1.png" class="peep">
+                </label>
+                <label for="tab2" class="image-card">
+                    <img src="pictures/People (1) 1.png" class="peep-1">
+                </label>
+            </div>
+
+            <div class="tab-content">
+                <div class="content-1">
+                    <div class="cohort-container">
+                        <div class="date">
+                            <div class="date-head">
+                                <div class="stu-head">
+                                    <h3> Select Students</h3>
+                                    <a href="#" class="pro">Product Management <i class="fa-solid fa-xmark"></i></a>
+                                    <a href="#" class="pro">Data Analytics <i class="fa-solid fa-xmark"></i></a>
+                                </div>
+                                <a href="#" class="stu-srch"><i class="fa-solid fa-magnifying-glass"></i></a>
+                            </div>
+
+                        </div>
+                        <div class="default">
+                            <div class="default-field">
+                                <label class="custom-checkbox">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <p class="check-text">Sarah Chen<span class="box_text">sarah@example.com • GPA:
+                                            3.9</span></p>
+                                </label>
+                            </div>
+                            <div class="default-field">
+                                <label class="custom-checkbox">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <p class="check-text">Sarah Chen<span class="box_text">sarah@example.com • GPA:
+                                            3.9</span></p>
+                                </label>
+                            </div>
+                            <div class="default-field">
+                                <label class="custom-checkbox">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <p class="check-text">Sarah Chen<span class="box_text">sarah@example.com • GPA:
+                                            3.9</span></p>
+                                </label>
+                            </div>
+                            <div class="default-field">
+                                <label class="custom-checkbox">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <p class="check-text">Sarah Chen<span class="box_text">sarah@example.com • GPA:
+                                            3.9</span></p>
+                                </label>
+                            </div>
+                            <div class="default-field">
+                                <label class="custom-checkbox">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <p class="check-text">Sarah Chen<span class="box_text">sarah@example.com • GPA:
+                                            3.9</span></p>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="calendar-wrapper">
+                            <label>Select a date:</label>
+                            <div class="custom-date" id="customDateField">
+                                <span id="selectedDate">DD/MM/YYYY</span>
+                                <i class="fa-solid fa-angle-down" id="calendarIcon"></i>
+                            </div>
+
+                            <div class="calendar-popup" id="calendarPopup">
+                                <input type="text" id="dob" placeholder="Pick a date" readonly>
+                                <div class="calendar-actions">
+                                    <button type="button" class="cancel-btn">Cancel</button>
+                                    <button type="button" class="choose-btn">Choose Date</button>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="sum">
+                            <h3>Interview Summary</h3>
+                            <div class="group">
+                                <p class="comp-text">Company: <span class="go-txt">Google</span></p>
+                                <p class="comp-text">Role: <span class="go-txt">Full Stack Developer </span></p>
+                                <p class="comp-text">Domain: <span class="go-txt">Development</span></p>
+                                <p class="comp-text">Type of Interview: <span class="go-txt">Mixed</span></p>
+                            </div>
+                        </div>
+                        <button class="continue">Save&Continue</button>
+                    </div>
+                </div>
+
+                <div class="content-2">
+
+
+
+                    <div class="sell_cohort">
+                        <h3>Select Cohort</h3>
+                        <div class="slice-search">
+                            <input type="text" placeholder="Search Candidates" class="can-srch">
+                            <img src="pictures/Frame (20).png" class="search-icon">
+                        </div>
+
+                    </div>
+                    <div class="form-group">
+                        <div class="custom-dropdown" data-selected="">
+                            <div class="dropdown-selected">
+                                <span>Select Cohort</span>
+                                <i class="fa fa-angle-down"></i>
+                            </div>
+                            <ul class="dropdown-options">
+                                <li>Cohort 1</li>
+                                <li>Cohort 2</li>
+                            </ul>
+                        </div>
+
+                    </div>
+                    <div class="custom-field">
+                        <label class="cohort-checkbox">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span class="label-text">Cohort 01</span>
+                        </label>
+                        <span class="student-count">46 Students</span>
+                    </div>
+
+                    <div class="custom-field">
+                        <label class="cohort-checkbox">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span class="label-text">Cohort 02</span>
+                        </label>
+                        <span class="student-count">46 Students</span>
+                    </div>
+                    <div class="form-group">
+                        <label>Domain</label>
+                        <div class="custom-dropdown" data-selected="">
+                            <div class="dropdown-selected">
+                                <span>Development</span>
+                                <i class="fa fa-angle-down"></i>
+                            </div>
+                            <ul class="dropdown-options">
+                                <li>a</li>
+                                <li>b</li>
+                            </ul>
+                        </div>
+
+                    </div>
+                    <div class="calendar-wrapper">
+                        <label>Select a date:</label>
+                        <div class="custom-date" id="customDateField">
+                            <span id="selectedDate">DD/MM/YYYY</span>
+                            <i class="fa-solid fa-angle-down" id="calendarIcon"></i>
+                        </div>
+
+                        <div class="calendar-popup" id="calendarPopup">
+                            <input type="text" id="dob" placeholder="Pick a date" readonly>
+                            <div class="calendar-actions">
+                                <button type="button" class="cancel-btn">Cancel</button>
+                                <button type="button" class="choose-btn">Choose Date</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sum">
+                        <h3>Interview Summary</h3>
+                        <div class="group">
+                            <p class="comp-text">Company: <span class="go-txt">Google</span></p>
+                            <p class="comp-text">Role: <span class="go-txt">Full Stack Developer </span></p>
+                            <p class="comp-text">Domain: <span class="go-txt">Development</span></p>
+                            <p class="comp-text">Type of Interview: <span class="go-txt">Mixed</span></p>
+                        </div>
+                    </div>
+                    <button class="finish">Publish Now</button>
+                </div>
+            </div>
+        </div>
+    </main>
+    </div>

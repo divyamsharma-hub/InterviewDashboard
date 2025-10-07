@@ -1,0 +1,288 @@
+.settings-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    background: #141226;
+    border-radius: 18px;
+}
+
+.set-head p {
+    margin-bottom: 20px;
+}
+
+.set-head h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.overall,
+.overall_1 {
+    max-width: 100%;
+    /* width: 1280px; */
+    padding: 15px;
+}
+
+.overall h4 {
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+.overall_1 h4 {
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+.default {
+    display: grid;
+    grid-template: repeat(1, 1fr) / repeat(3, 1fr);
+    gap: 10px;
+}
+
+.default-field {
+    background: #FFFFFF1A;
+    border: 1px solid #2F2B56;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.custom-checkbox {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-size: 16px;
+    color: white;
+    user-select: none;
+    gap: 8px;
+}
+
+.custom-checkbox input {
+    display: none;
+}
+
+.custom-checkbox .checkmark {
+    width: 18px;
+    height: 18px;
+    border-radius: 4px;
+    background-color: transparent;
+    transition: all 0.3s ease;
+    position: relative;
+    border: 1px solid #FFFFFF33;
+}
+
+.custom-checkbox input:checked+.checkmark {
+    background-color: #F0BC39;
+}
+
+.custom-checkbox input:checked+.checkmark::after {
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: 2px;
+    width: 4px;
+    height: 8px;
+    border: solid black;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+button.configure {
+    background: linear-gradient(180deg, #FCE9B6 -56.67%, #F0BC39 100%);
+    border: 1px solid;
+    border-image-source: radial-gradient(12.7% 44.44% at 21.76% 0%, rgba(205, 239, 254, 0.6) 0%, rgba(205, 239, 254, 0) 100%);
+    padding: 10px;
+    float: right;
+    border-radius: 12px;
+    width: 244px;
+    margin-top: 30px;
+}
+
+.drop_down,
+.drop_down *:focus,
+.drop_down *:active,
+button:focus,
+button:active,
+label:focus,
+label:active,
+input:focus,
+input:active,
+li:focus,
+li:active {
+  outline: none !important;
+  box-shadow: none !important;
+  -webkit-tap-highlight-color: transparent !important;
+  background: transparent !important;
+}
+
+
+.drop_down,
+.drop_down * {
+  user-select: none; 
+}
+
+li, button, label {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+
+
+@media (max-width: 1280px) {
+
+    .overall,
+    .overall_1 {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .default {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    button.configure {
+        width: 200px;
+    }
+}
+
+/* ---------- 1024px ---------- */
+@media (max-width: 1024px) {
+    .set-head h3 {
+        font-size: 20px;
+    }
+
+    .overall h4,
+    .overall_1 h4 {
+        font-size: 16px;
+    }
+
+    .default {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .default-field {
+        padding: 12px;
+    }
+
+    .custom-checkbox {
+        font-size: 15px;
+    }
+
+    .custom-checkbox .checkmark {
+        width: 16px;
+        height: 16px;
+    }
+
+    button.configure {
+        width: 180px;
+        font-size: 14px;
+        padding: 8px;
+    }
+}
+
+/* ---------- 768px ---------- */
+@media (max-width: 768px) {
+    .settings-container {
+        gap: 20px;
+        padding: 15px;
+    }
+
+    .set-head h3 {
+        font-size: 18px;
+        /* text-align: center; */
+    }
+
+    .set-head p {
+        /* text-align: center; */
+        margin-bottom: 15px;
+    }
+
+    .overall,
+    .overall_1 {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .default {
+        grid-template-columns: 2fr 2fr;
+        gap: 15px;
+    }
+
+    .default-field {
+        padding: 10px;
+    }
+
+    .custom-checkbox {
+        font-size: 14px;
+    }
+
+    .custom-checkbox .checkmark {
+        width: 16px;
+        height: 16px;
+    }
+
+    button.configure {
+        width: 100%;
+        float: none;
+        display: block;
+        margin: 20px auto 0;
+    }
+}
+
+@media (max-width: 767px) {
+    .default {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+}
+
+/* ---------- 580px ---------- */
+@media (max-width: 580px) {
+    .set-head h3 {
+        font-size: 16px;
+    }
+
+    .overall h4,
+    .overall_1 h4 {
+        font-size: 15px;
+        text-align: center;
+    }
+
+    .default {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .default-field {
+        padding: 10px;
+    }
+
+    .custom-checkbox {
+        font-size: 14px;
+        gap: 6px;
+    }
+
+    .custom-checkbox .checkmark {
+        width: 14px;
+        height: 14px;
+    }
+    .custom-checkbox  input:checked    + .checkmark::after {
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: 2px;
+    width:2px;
+    height: 5px;
+    border: solid black;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+    button.configure {
+        width: 100%;
+        padding: 10px;
+        font-size: 14px;
+    }
+}

@@ -1,0 +1,206 @@
+<section class="page" id="page-knowledge">
+    <h3>Knowledge Base</h3>
+    <p>Select a domain to begin training your AI models with specialized content</p>
+    <div class="Knowledge-analysis">
+        <div class="k-head">
+            <h4>Select Training Domain</h4>
+
+<div class="drop_down" (click)="toggleDropdown()">
+  <div class="selected">{{ selected }}</div>
+  <i class="fa-solid" [ngClass]="isOpen ? 'fa-angle-up' : 'fa-angle-down'"></i>
+
+  <ul class="options" *ngIf="isOpen">
+    <li *ngFor="let option of options" (click)="selectOption(option); $event.stopPropagation()">
+      {{ option }}
+    </li>
+  </ul>
+</div>
+        </div>
+        <div class="know_grid">
+            <div class="k-1">
+                <div class="centre">
+                    <div class="centre-left">
+                        <h5>Product Management</h5>
+                        <p>Product strategy, roadmapping,
+                            and stakeholder management</p>
+                    </div>
+                    <div class="centre-right">
+                        <h5>15</h5>
+                        <p>Files</p>
+                    </div>
+                </div>
+                <p>Last trained: 6 hours ago</p>
+            </div>
+            <div class="k-1">
+                <div class="centre">
+                    <div class="centre-left">
+                        <h5>Product Management</h5>
+                        <p>Product strategy, roadmapping,
+                            and stakeholder management</p>
+                    </div>
+                    <div class="centre-right">
+                        <h5>15</h5>
+                        <p>Files</p>
+                    </div>
+                </div>
+                <p>Last trained: 6 hours ago</p>
+            </div>
+            <div class="k-1">
+                <div class="centre">
+                    <div class="centre-left">
+                        <h5>Product Management</h5>
+                        <p>Product strategy, roadmapping,
+                            and stakeholder management</p>
+                    </div>
+                    <div class="centre-right">
+                        <h5>15</h5>
+                        <p>Files</p>
+                    </div>
+                </div>
+                <p>Last trained: 6 hours ago</p>
+            </div>
+            <div class="k-1">
+                <div class="centre">
+                    <div class="centre-left">
+                        <h5>Product Management</h5>
+                        <p>Product strategy, roadmapping,
+                            and stakeholder management</p>
+                    </div>
+                    <div class="centre-right">
+                        <h5>15</h5>
+                        <p>Files</p>
+                    </div>
+                </div>
+                <p>Last trained: 6 hours ago</p>
+            </div>
+            <div class="k-1">
+                <div class="centre">
+                    <div class="centre-left">
+                        <h5>Product Management</h5>
+                        <p>Product strategy, roadmapping,
+                            and stakeholder management</p>
+                    </div>
+                    <div class="centre-right">
+                        <h5>15</h5>
+                        <p>Files</p>
+                    </div>
+                </div>
+                <p>Last trained: 6 hours ago</p>
+            </div>
+            <div class="k-1">
+                <div class="centre">
+                    <div class="centre-left">
+                        <h5>Product Management</h5>
+                        <p>Product strategy, roadmapping,
+                            and stakeholder management</p>
+                    </div>
+                    <div class="centre-right">
+                        <h5>15</h5>
+                        <p>Files</p>
+                    </div>
+                </div>
+                <p>Last trained: 6 hours ago</p>
+            </div>
+        </div>
+    </div>
+    <div class="manage">
+        <h3>Product Management</h3>
+        <p>Ready to train AI models for product interviews</p>
+        <div class="manage_centre">
+            <div class="left-manage">
+
+                <input type="file" id="upload_cloud" hidden>
+
+
+                <label for="upload_cloud" class="upload-data">
+
+                    <img src="https://dlvkyia8i4zmz.cloudfront.net/UWe9pTRPTEexklPlmiv1_cloud_add.png" class="up_cloud">
+                    <h4 class="up-heading">Choose a file or drag & drop it here</h4>
+                    <div class="list_order">
+                        <div class="list">
+                            <img src="https://dlvkyia8i4zmz.cloudfront.net/GC3donpkTMSx6un4xM6g_Frame__21_.png">
+                            <h4>Interview Transcripts</h4>
+                            <p>PDF, TXT, DOCX</p>
+                        </div>
+                        <div class="list">
+                            <img src="https://dlvkyia8i4zmz.cloudfront.net/S4iVwOvVQi8hKdSkxDIg_SVG.png">
+                            <h4>Company Documents</h4>
+                            <p>JDs, Guidelines, Policies</p>
+                        </div>
+                        <div class="list">
+
+                            <img src="https://dlvkyia8i4zmz.cloudfront.net/G1AdUAmTXmqwfM0IjoQg_Frame__18_.png">
+                            <h4>Preparation Material</h4>
+                            <p>Study guides, Examples</p>
+                        </div>
+                    </div>
+                </label>
+            </div>
+
+            <div class="right-manage">
+                <div class="right-btn">
+                    <button class="link">Please enter website link</button>
+                    <button class="link">Fetch Links</button>
+                </div>
+                <div class="right-src">
+                    <h5>Supported Sources</h5>
+                    <ul class="right-list">
+                        <li>Company Career Page</li>
+                        <li>Job Posting Sites</li>
+                        <li>Interview Preparation Sites</li>
+                        <li>Technical Documentation</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="files_uploads">
+        <div class="files-heading">
+            <h3>File Uploaded (15)</h3>
+            <p>Add new data to improve AI model performance</p>
+        </div>
+        <div class="files_grid">
+            <div class="entry">
+                <div class="entry-left">
+                    <img src="https://dlvkyia8i4zmz.cloudfront.net/GC3donpkTMSx6un4xM6g_Frame__21_.png" class="j-img">
+                    <h4>Technical_Interview_Transcripts_Batch_15.pdf</h4>
+                </div>
+                <div class="entry-right">
+                    <p><a href="#" class="entry_check"><i class="fa-solid fa-check"></i></a>2 hours ago</p>
+                    <a href="#" class="can"><i class="fa-solid fa-trash-can"></i></a>
+                </div>
+            </div>
+            <div class="entry">
+                <div class="entry-left">
+                    <img src="	https://dlvkyia8i4zmz.cloudfront.net/BJRs2eMUS5Ce5mQtGVNM_Frame__19_.png" class="j-img">
+                    <h4>Google_SWE_Job_Descriptions.docx</h4>
+                </div>
+                <div class="entry-right">
+                    <p><a href="#" class="can-1"><i class="fa-solid fa-clock"></i></a> 3 hours ago</p>
+                    <a href="#" class="can"><i class="fa-solid fa-trash-can"></i></a>
+                </div>
+            </div>
+            <div class="entry">
+                <div class="entry-left">
+                    <img src="https://dlvkyia8i4zmz.cloudfront.net/GC3donpkTMSx6un4xM6g_Frame__21_.png" class="j-img">
+                    <h4>Behavioral_Interview_Examples.pdf</h4>
+                </div>
+                <div class="entry-right">
+                    <p><a href="#" class="entry_check"><i class="fa-solid fa-check"></i></a>5 hours ago</p>
+                    <a href="#" class="can"><i class="fa-solid fa-trash-can"></i></a>
+                </div>
+            </div>
+            <div class="entry">
+                <div class="entry-left">
+                    <img src="https://dlvkyia8i4zmz.cloudfront.net/GC3donpkTMSx6un4xM6g_Frame__21_.png" class="j-img">
+                    <h4>System_Design_Guidelines.pdf</h4>
+                </div>
+                <div class="entry-right">
+                    <p><a href="#" class="entry_check"><i class="fa-solid fa-check"></i></a>1 day ago</p>
+                    <a href="#" class="can"><i class="fa-solid fa-trash-can"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</section>
